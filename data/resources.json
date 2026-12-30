@@ -49,6 +49,12 @@
               "name": "ASlide",
               "url": "https://github.com/MrPeterJin/ASlide/",
               "description": "An integrated pathology image reading library with broad format support."
+            },
+            {
+              "order": 8,
+              "name": "SlideViewer",
+              "url": "https://github.com/ounme/slideviewer",
+              "description": "A Python desktop viewer for whole-slide images with annotation tools, vector tile rendering, and a pixel classifier."
             }
           ]
         },

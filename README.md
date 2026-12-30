@@ -1403,6 +1403,7 @@ The following comparison table systematically evaluates the PFMs across **13 dis
 5. [large_image](https://girder.github.io/large_image/): A tile-source library for serving and processing large images, including WSI-style tiled access.
 6. [paquo](https://paquo.readthedocs.io/): A Python interface for interacting with QuPath projects and annotations.
 7. [ASlide](https://github.com/MrPeterJin/ASlide/): An integrated pathology image reading library with broad format support.
+8. [SlideViewer](https://github.com/ounme/slideviewer): A Python desktop viewer for whole-slide images with annotation tools, vector tile rendering, and a pixel classifier.
 
 ### Preprocessing, QC, and Image Analysis
 1. [histolab](https://github.com/histolab/histolab): A digital pathology image-processing library for WSI tiling and tissue-aware preprocessing.
